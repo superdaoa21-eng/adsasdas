@@ -1,4 +1,4 @@
--- https://discord.gg/leakdd
+-- https://discord.gg/xbBKQ9PKmY
 print("Hello World")
 if not game:IsLoaded() then game.Loaded:Wait() end
 pcall(function()
